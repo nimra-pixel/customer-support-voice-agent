@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice Support Agent — Browser Demo</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f1117;
+      color: #e8e8e8;
+    }
+    h1 { font-size: 1.4rem; font-weight: 600; }
+    p  { color: #9aa0aa; max-width: 420px; text-align: center; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <h1>Customer Support Voice Agent</h1>
+  <p>Click the widget below to start a voice conversation with the agent —
+     no phone number needed, it connects over WebRTC.</p>
+
+  <telnyx-ai-agent
+      agent-id="assistant-636da27a-3ba7-49c0-9bbd-c346c1820cc4"
+      environment="production"></telnyx-ai-agent>
+  <script async src="https://unpkg.com/@telnyx/ai-agent-widget@next"></script>
+
+</body>
+</html>

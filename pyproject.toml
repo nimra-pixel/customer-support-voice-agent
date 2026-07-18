@@ -1,0 +1,18 @@
+[project]
+name = "voice-support-agent"
+version = "1.0.0"
+description = "Customer support voice AI agent -- Telnyx AI Assistant Builder + FastAPI dynamic variables webhook"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "telnyx>=2.1.5",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+include = ["main.py"]
